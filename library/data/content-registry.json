@@ -1,0 +1,99 @@
+{
+  "version": "1.0",
+  "last_updated": "2026-12-26",
+  "notice": "هذا سجل تأسيسي. صفحات الأنظمة الحالية تعريفية وروابط مرجعية فقط؛ لم يتم بعد استيراد ومطابقة النص الكامل لكل مادة رسمياً.",
+  "systems": [
+    {
+      "id": "civil-transactions",
+      "name": "نظام المعاملات المدنية",
+      "page": "/library/civil-transactions.html",
+      "official_source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/655fdb42-8c96-422b-b8c4-b04f0095c94c/1",
+      "verification_status": "reference_only",
+      "article_pages_published": 0
+    },
+    {
+      "id": "evidence",
+      "name": "نظام الإثبات",
+      "page": "/library/evidence.html",
+      "official_source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/2716057c-c097-4bad-8e1e-ae1400c678d5/1",
+      "verification_status": "reference_only",
+      "article_pages_published": 0
+    },
+    {
+      "id": "labor",
+      "name": "نظام العمل",
+      "page": "/library/labor.html",
+      "official_source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/08381293-6388-48e2-8ad2-a9a700f2aa94/1",
+      "verification_status": "reference_only",
+      "article_pages_published": 0
+    },
+    {
+      "id": "companies",
+      "name": "نظام الشركات",
+      "page": "/library/companies.html",
+      "official_source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/a8376aea-1bc3-49d4-9027-aed900b555af/1",
+      "verification_status": "reference_only",
+      "article_pages_published": 0
+    },
+    {
+      "id": "personal-status",
+      "name": "نظام الأحوال الشخصية",
+      "page": "/library/personal-status.html",
+      "official_source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/4d72d829-947b-45d5-b9b5-ae5800d6bac2/1",
+      "verification_status": "reference_only",
+      "article_pages_published": 0
+    },
+    {
+      "id": "enforcement",
+      "name": "نظام التنفيذ",
+      "page": "/library/enforcement.html",
+      "official_source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/SearchDetails/?Id=67dd54bc-c33a-48c8-8356-b44700a9ab55&Query=",
+      "verification_status": "reference_only",
+      "article_pages_published": 0
+    }
+  ],
+  "contract_categories": [
+    {
+      "id": "sale",
+      "name": "عقد البيع",
+      "status": "planned",
+      "published_pages": 0
+    },
+    {
+      "id": "lease",
+      "name": "عقد الإيجار",
+      "status": "planned",
+      "published_pages": 0
+    },
+    {
+      "id": "employment",
+      "name": "عقد العمل",
+      "status": "planned",
+      "published_pages": 0
+    },
+    {
+      "id": "construction",
+      "name": "عقد المقاولة",
+      "status": "planned",
+      "published_pages": 0
+    },
+    {
+      "id": "agency",
+      "name": "عقد الوكالة",
+      "status": "planned",
+      "published_pages": 0
+    },
+    {
+      "id": "partnership",
+      "name": "عقد الشركة والشراكة",
+      "status": "planned",
+      "published_pages": 0
+    },
+    {
+      "id": "loan",
+      "name": "عقد القرض",
+      "status": "planned",
+      "published_pages": 0
+    }
+  ]
+}
