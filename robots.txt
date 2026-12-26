@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://hissah.sa/sitemap.xml
+Sitemap: https://hissah.aalali.com/sitemap.xml
