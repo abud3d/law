@@ -48,8 +48,10 @@
       "name": "نظام التنفيذ",
       "page": "/library/enforcement.html",
       "official_source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/SearchDetails/?Id=67dd54bc-c33a-48c8-8356-b44700a9ab55&Query=",
-      "verification_status": "reference_only",
-      "article_pages_published": 0
+      "verification_status": "needs_current_text_review",
+      "article_pages_published": 0,
+      "current_update_url": "https://www.moj.gov.sa/ar/MediaCenter/News/Pages/NewsDetails.aspx?itemId=1786",
+      "review_note": "أعلنت وزارة العدل بدء العمل بنظام تنفيذ جديد بالمرسوم الملكي م/237 في 29 أكتوبر 2026؛ يلزم استبدال المرجع القديم ومطابقة النص واللائحة قبل نشر المواد."
     }
   ],
   "contract_categories": [
