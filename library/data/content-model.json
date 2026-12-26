@@ -1,0 +1,103 @@
+{
+  "version": "1.0",
+  "language": "ar-SA",
+  "purpose": "نموذج بيانات للموسوعة القانونية. لا يُعد هذا الملف نصاً نظامياً أو مصدراً قانونياً.",
+  "entities": {
+    "system": {
+      "required": [
+        "id",
+        "name",
+        "slug",
+        "official_source_url",
+        "source_authority",
+        "verification_status"
+      ],
+      "optional": [
+        "publication_date",
+        "effective_date",
+        "last_verified",
+        "chapters"
+      ]
+    },
+    "chapter": {
+      "required": [
+        "id",
+        "system_id",
+        "title",
+        "slug",
+        "order"
+      ],
+      "optional": [
+        "summary",
+        "articles"
+      ]
+    },
+    "article": {
+      "required": [
+        "id",
+        "system_id",
+        "article_number",
+        "title",
+        "slug",
+        "official_text",
+        "official_source_url",
+        "source_authority",
+        "verification_status",
+        "last_verified"
+      ],
+      "optional": [
+        "chapter_id",
+        "paragraphs",
+        "amendment_note",
+        "related_articles",
+        "related_contracts",
+        "editorial_explanation"
+      ]
+    },
+    "contract": {
+      "required": [
+        "id",
+        "name",
+        "slug",
+        "contract_type",
+        "verification_status"
+      ],
+      "optional": [
+        "legal_basis",
+        "clauses",
+        "paragraphs",
+        "model_document",
+        "reviewed_by",
+        "last_reviewed",
+        "disclaimer"
+      ]
+    }
+  },
+  "verification_status_values": [
+    "reference_only",
+    "source_checked",
+    "text_transcribed",
+    "legally_reviewed",
+    "published"
+  ],
+  "publication_rule": "لا تُنشأ صفحة عامة أو تُضاف إلى sitemap إلا إذا كان لها محتوى فريد مكتمل، ومصدر محدد، وحالة تحقق مناسبة، ورابط canonical صحيح. لا تنشر السجلات البحثية على أنها نصوص رسمية.",
+  "page_routes": {
+    "system": "/library/{system-slug}.html",
+    "chapter": "/library/{system-slug}/chapters/{chapter-slug}.html",
+    "article": "/library/{system-slug}/articles/{article-slug}.html",
+    "contract": "/library/contracts/{contract-slug}.html"
+  },
+  "seo_requirements": [
+    "title_unique",
+    "meta_description_unique",
+    "canonical_self",
+    "h1_single",
+    "semantic_headings",
+    "breadcrumb_list",
+    "internal_links",
+    "source_attribution",
+    "last_reviewed_visible",
+    "mobile_accessible",
+    "http_200_before_sitemap"
+  ]
+}
