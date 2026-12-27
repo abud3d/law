@@ -1,0 +1,50 @@
+[
+  {
+    "id": "commercial",
+    "name": "تجارية وشركات"
+  },
+  {
+    "id": "real-estate",
+    "name": "عقارية ومقاولات"
+  },
+  {
+    "id": "labor",
+    "name": "عمالية"
+  },
+  {
+    "id": "personal-status",
+    "name": "أحوال شخصية"
+  },
+  {
+    "id": "civil",
+    "name": "حقوقية ومدنية"
+  },
+  {
+    "id": "criminal",
+    "name": "جزائية"
+  },
+  {
+    "id": "enforcement",
+    "name": "تنفيذ وديون"
+  },
+  {
+    "id": "administrative",
+    "name": "إدارية ووظيفية"
+  },
+  {
+    "id": "finance",
+    "name": "مصرفية وتمويل وتأمين"
+  },
+  {
+    "id": "tax",
+    "name": "زكوية وضريبية وجمركية"
+  },
+  {
+    "id": "ip-tech",
+    "name": "ملكية فكرية وتقنية"
+  },
+  {
+    "id": "securities",
+    "name": "أوراق مالية واستثمار"
+  }
+]
