@@ -1,7 +1,7 @@
 {
   "version": "1.0",
   "last_updated": "2026-12-26",
-  "notice": "هذا سجل تأسيسي. صفحات الأنظمة الحالية تعريفية وروابط مرجعية فقط؛ لم يتم بعد استيراد ومطابقة النص الكامل لكل مادة رسمياً.",
+  "notice": "صفحات العقود الاسترشادية أضيفت. لم تُنشأ صفحات المواد النظامية بعد لأن نصوص مجموعة البيانات البحثية لم تطابق مادةً بمادة مع النصوص الرسمية؛ لا تُنشر أي مادة حتى توثيقها.",
   "systems": [
     {
       "id": "civil-transactions",
@@ -48,52 +48,64 @@
       "name": "نظام التنفيذ",
       "page": "/library/enforcement.html",
       "official_source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/SearchDetails/?Id=67dd54bc-c33a-48c8-8356-b44700a9ab55&Query=",
-      "verification_status": "reference_only",
-      "article_pages_published": 0
+      "verification_status": "needs_current_text_review",
+      "article_pages_published": 0,
+      "current_update_url": "https://www.moj.gov.sa/ar/MediaCenter/News/Pages/NewsDetails.aspx?itemId=1786",
+      "review_note": "أعلنت وزارة العدل بدء العمل بنظام تنفيذ جديد بالمرسوم الملكي م/237 في 29 أكتوبر 2026؛ يلزم استبدال المرجع القديم ومطابقة النص واللائحة قبل نشر المواد."
     }
   ],
   "contract_categories": [
     {
       "id": "sale",
       "name": "عقد البيع",
-      "status": "planned",
-      "published_pages": 0
+      "status": "draft_guide_available",
+      "published_pages": 1,
+      "page": "/library/contracts/sale.html"
     },
     {
       "id": "lease",
       "name": "عقد الإيجار",
-      "status": "planned",
-      "published_pages": 0
+      "status": "draft_guide_available",
+      "published_pages": 1,
+      "page": "/library/contracts/lease.html"
     },
     {
       "id": "employment",
       "name": "عقد العمل",
-      "status": "planned",
-      "published_pages": 0
+      "status": "draft_guide_available",
+      "published_pages": 1,
+      "page": "/library/contracts/employment.html"
     },
     {
       "id": "construction",
       "name": "عقد المقاولة",
-      "status": "planned",
-      "published_pages": 0
+      "status": "draft_guide_available",
+      "published_pages": 1,
+      "page": "/library/contracts/construction.html"
     },
     {
       "id": "agency",
       "name": "عقد الوكالة",
-      "status": "planned",
-      "published_pages": 0
+      "status": "draft_guide_available",
+      "published_pages": 1,
+      "page": "/library/contracts/agency.html"
     },
     {
       "id": "partnership",
       "name": "عقد الشركة والشراكة",
-      "status": "planned",
-      "published_pages": 0
+      "status": "draft_guide_available",
+      "published_pages": 1,
+      "page": "/library/contracts/partnership.html"
     },
     {
       "id": "loan",
       "name": "عقد القرض",
-      "status": "planned",
-      "published_pages": 0
+      "status": "draft_guide_available",
+      "published_pages": 1,
+      "page": "/library/contracts/loan.html"
     }
-  ]
+  ],
+  "contract_library_index": "/library/contracts/",
+  "article_pages_published": 0,
+  "article_generation": "scripts/generate_legal_pages.py — accepts only records with verification_status=published and official source metadata."
 }
