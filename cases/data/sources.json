@@ -1,0 +1,90 @@
+{
+  "schema_version": "1.0.0",
+  "purpose": "سجل مصادر رسمية لاستخراج القضايا والقرارات؛ هذه السجلات مصادر تجميعية وليست قضايا فردية.",
+  "sources": [
+    {
+      "id": "moj-judgments-portal",
+      "name": "البوابة القانونية – الأحكام القضائية",
+      "authority": "وزارة العدل السعودية",
+      "url": "https://laws.moj.gov.sa/",
+      "content_types": [
+        "أحكام محاكم الدرجة الأولى النهائية",
+        "أحكام محاكم الاستئناف",
+        "أحكام المحكمة العليا"
+      ],
+      "access": "بحث وتصفح عبر البوابة",
+      "download": "تختلف إمكانية تنزيل الوثيقة بحسب سجل الحكم؛ لم يتم التحقق من تنزيل جماعي أو API عام",
+      "reuse": "تراجع سياسة وزارة العدل وشروط الوثيقة قبل نسخ نص الحكم أو إعادة توزيعه",
+      "evidence_url": "https://laws.moj.gov.sa/",
+      "evidence_note": "تعرض البوابة مجموعة من الأحكام القضائية المنشورة بمختلف درجاتها.",
+      "status": "verified_source_not_yet_harvested"
+    },
+    {
+      "id": "moj-open-data-policy",
+      "name": "سياسة البيانات المفتوحة – وزارة العدل",
+      "authority": "وزارة العدل السعودية",
+      "url": "https://www.moj.gov.sa/ar/OpenData/Pages/OpenDataPolicy.aspx",
+      "content_types": [
+        "الأحكام والسوابق القضائية",
+        "التقارير العدلية",
+        "الكتاب الإحصائي السنوي",
+        "المجلة العدلية"
+      ],
+      "access": "سياسة عامة منشورة",
+      "download": "تذكر الوزارة صيغ CSV وXLS وJSON وXML للبيانات المفتوحة وإمكان التصدير أو تقديم طلب",
+      "reuse": "الإشارة إلى الوزارة، وعدم تعديل البيانات الأصلية، والالتزام بالرخصة المرفقة بكل مجموعة",
+      "evidence_url": "https://www.moj.gov.sa/ar/OpenData/Pages/OpenDataPolicy.aspx",
+      "status": "verified_policy"
+    },
+    {
+      "id": "moj-open-data-library",
+      "name": "مكتبة البيانات المفتوحة – وزارة العدل",
+      "authority": "وزارة العدل السعودية",
+      "url": "https://www.moj.gov.sa/ar/opendata/Pages/library.aspx",
+      "content_types": [
+        "إحصاءات القضايا المقيدة والمنجزة",
+        "بيانات عدلية دورية"
+      ],
+      "access": "مكتبة مجموعات البيانات",
+      "download": "بحسب مجموعة البيانات المنشورة",
+      "reuse": "تطبق رخصة كل مجموعة؛ البيانات الإحصائية ليست بديلاً عن نصوص الأحكام",
+      "evidence_url": "https://www.moj.gov.sa/ar/opendata/Pages/library.aspx",
+      "status": "verified_source_not_yet_harvested"
+    },
+    {
+      "id": "bog-judicial-digests",
+      "name": "مدونات الأحكام والمبادئ القضائية",
+      "authority": "ديوان المظالم",
+      "url": "https://www.bog.gov.sa/",
+      "content_types": [
+        "أحكام إدارية",
+        "أحكام تجارية ضمن اختصاص الديوان",
+        "مبادئ قضائية"
+      ],
+      "access": "تصفح وبحث في الإصدارات المنشورة",
+      "download": "إصدارات رقمية؛ يجب التحقق من رابط وحقوق كل مجلد",
+      "reuse": "لا يفترض ترخيص إعادة نشر النص الكامل؛ تحفظ الإحالة للمصدر الرسمي",
+      "evidence_url": "https://www.bog.gov.sa/MediaCenter/news/Pages/news-10288.aspx",
+      "evidence_note": "أعلن الديوان نشر مجموعات أحكام ومبادئ إدارية للأعوام 1441–1443هـ ومبادئ المحكمة الإدارية العليا لعام 1442هـ.",
+      "status": "verified_source_not_yet_harvested"
+    },
+    {
+      "id": "gstc-decisions",
+      "name": "مدونات القرارات والمبادئ",
+      "authority": "الأمانة العامة للجان الزكوية والضريبية والجمركية",
+      "url": "https://www.gstc.gov.sa/ar/MediaCenter/News/Pages/default.aspx",
+      "content_types": [
+        "قرارات زكوية",
+        "قرارات ضريبية",
+        "قرارات جمركية",
+        "مبادئ ودفوع"
+      ],
+      "access": "مدونات وملفات PDF منشورة على الموقع",
+      "download": "روابط PDF مباشرة لبعض الإصدارات؛ لا يوجد في هذه المرحلة استخراج كامل للقرارات الفردية",
+      "reuse": "يجب فحص شروط كل وثيقة قبل إعادة نشر النص؛ الإحالة للمصدر مطلوبة",
+      "evidence_url": "https://www.gstc.gov.sa/ar/MediaCenter/News/Pages/2025-Decisions.aspx",
+      "evidence_note": "أعلنت الأمانة نشر ثلاث مدونات لقرارات عام 2025 تتضمن أكثر من 330 قراراً بحسب خبرها الرسمي.",
+      "status": "verified_source_not_yet_harvested"
+    }
+  ]
+}
