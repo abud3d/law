@@ -13,7 +13,7 @@ def block(v):
     if isinstance(v,list): return "<ul>"+ "".join("<li>"+esc(x)+"</li>" for x in v)+"</ul>" if v else "<p>لم ترد تفاصيل موثقة في المصدر المنشور.</p>"
     if not v: return "<p>لم ترد تفاصيل موثقة في المصدر المنشور.</p>"
     # Content fields are authored HTML in the reviewed dataset; escape plain text by default.
-    return str(v) if re.search(r"</?(p|ul|ol|li|a|strong|em|blockquote|h[3-6])(?:\\s|>)",str(v),re.I) else "<p>"+esc(v)+"</p>"
+    return str(v) if re.search(r"</?(p|ul|ol|li|a|strong|em|blockquote|h[3-6])(?:\s|>)",str(v),re.I) else "<p>"+esc(v)+"</p>"
 def link_list(items):
     return "".join('<li><a href="'+esc(x["url"])+'">'+esc(x["title"])+'</a></li>' for x in items) or "<li>لا توجد روابط إضافية موثقة حالياً.</li>"
 def main():
@@ -51,10 +51,10 @@ def main():
           "FACTS":block(c.get("facts")),"CLAIMS":block(c.get("claims")),"LEGAL_ISSUE":block(c.get("legal_issue")),
           "ARGUMENTS":block(c.get("arguments")),"REASONS":block(c.get("reasons")),"OUTCOME":block(c.get("outcome")),
           "LEGAL_REFERENCES":block(c.get("legal_references")),"LESSONS":block(c.get("lessons")),
-          "SOURCE_BLOCK":'<a href="'+esc(c["source_url"])+'" rel="nofollow noopener">'+esc(c.get("source_title") or c["source_url"])+'</a><br>'+esc(c.get("source_locator",""))+' · تاريخ الاطلاع: '+esc(c.get("accessed_at","")),
+          "SOURCE_BLOCK":'<a href="'+esc(c.get("source_url",""))+'" rel="nofollow noopener">'+esc(c.get("source_title") or c.get("source_url",""))+'</a><br>'+esc(c.get("source_locator",""))+' · تاريخ الاطلاع: '+esc(c.get("accessed_at","")),
           "RELATED_CASES":link_list([{"title":x["title"],"url":"../"+x["slug"]+"/"} for x in related]),
           "LIBRARY_LINKS":link_list(c.get("library_links",[])),
-          "CATEGORY_LINKS":link_list([{"title":cats[x],"url":"../#"+x} for x in c["categories"] if x in cats]),
+          "CATEGORY_LINKS":link_list([{"title":cats[x],"url":"../?category="+x} for x in c["categories"] if x in cats]),
           "YEAR":str(date.today().year)}
         page=TEMPLATE
         for key,value in replacements.items(): page=page.replace("{{"+key+"}}",value)
