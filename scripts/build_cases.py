@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Build verified case pages and their sitemap from cases/data/cases.json."""
 import html, json, re
+from urllib.parse import urlparse
 from pathlib import Path
 from datetime import date
 ROOT=Path(__file__).resolve().parents[1]
@@ -28,10 +29,16 @@ def main():
         if not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*",c["slug"]): raise SystemExit("Invalid slug: "+c["slug"])
         if c["slug"] in slugs: raise SystemExit("Duplicate slug: "+c["slug"])
         slugs.add(c["slug"])
+        if c["type"] not in ("official_decision","educational_case_study"): raise SystemExit("Unknown case type: "+c["slug"])
+        if len(str(c["summary"])) < 80: raise SystemExit("Summary too short for publication: "+c["slug"])
+        substantive=("facts","claims","legal_issue","arguments","reasons","outcome","legal_references","lessons")
+        if sum(bool(c.get(k)) for k in substantive) < 3: raise SystemExit("Insufficient substantive sections: "+c["slug"])
         if c["type"]=="official_decision" and not c.get("source_url"): raise SystemExit("Official case requires source_url: "+c["slug"])
+        if c.get("source_url") and urlparse(c["source_url"]).scheme != "https": raise SystemExit("Source URL must use HTTPS: "+c["slug"])
+        if c["type"]=="educational_case_study" and len(str(c.get("educational_notice",""))) < 25: raise SystemExit("Educational notice is too short: "+c["slug"])
         if c["type"]=="educational_case_study" and not c.get("educational_notice"): raise SystemExit("Educational case requires explicit notice: "+c["slug"])
         for item in c.get("library_links",[]):
-            if not item.get("title") or not item.get("url"): raise SystemExit("Invalid library link: "+c["slug"])
+            if not item.get("title") or not item.get("url") or urlparse(item["url"]).scheme not in ("https",""): raise SystemExit("Invalid library link: "+c["slug"])
     urls=[]
     for c in valid:
         related=[x for x in valid if x["id"]!=c["id"] and set(x.get("categories",[]))&set(c.get("categories",[]))]
