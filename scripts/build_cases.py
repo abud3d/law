@@ -51,7 +51,7 @@ def main():
           "FACTS":block(c.get("facts")),"CLAIMS":block(c.get("claims")),"LEGAL_ISSUE":block(c.get("legal_issue")),
           "ARGUMENTS":block(c.get("arguments")),"REASONS":block(c.get("reasons")),"OUTCOME":block(c.get("outcome")),
           "LEGAL_REFERENCES":block(c.get("legal_references")),"LESSONS":block(c.get("lessons")),
-          "SOURCE_BLOCK":'<a href="'+esc(c.get("source_url",""))+'" rel="nofollow noopener">'+esc(c.get("source_title") or c.get("source_url",""))+'</a><br>'+esc(c.get("source_locator",""))+' · تاريخ الاطلاع: '+esc(c.get("accessed_at","")),
+          "SOURCE_BLOCK":(('<a href="'+esc(c["source_url"])+'" rel="nofollow noopener">'+esc(c.get("source_title") or c["source_url"])+'</a><br>') if c.get("source_url") else "")+esc(c.get("source_locator",""))+' · تاريخ الاطلاع: '+esc(c.get("accessed_at","")),
           "RELATED_CASES":link_list([{"title":x["title"],"url":"../"+x["slug"]+"/"} for x in related]),
           "LIBRARY_LINKS":link_list(c.get("library_links",[])),
           "CATEGORY_LINKS":link_list([{"title":cats[x],"url":"../?category="+x} for x in c["categories"] if x in cats]),
@@ -60,7 +60,12 @@ def main():
         for key,value in replacements.items(): page=page.replace("{{"+key+"}}",value)
         out=ROOT/"cases"/c["slug"]/"index.html";out.parent.mkdir(parents=True,exist_ok=True);out.write_text(page,encoding="utf-8")
         if c.get("indexable") is True: urls.append(canonical)
-    xml='<?xml version="1.0" encoding="UTF-8"?>\\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\\n'+''.join("  <url><loc>"+html.escape(u)+"</loc></url>\\n" for u in urls)+"</urlset>\\n"
+    if valid: urls.insert(0, BASE)
+    xml='<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join("  <url><loc>"+html.escape(u)+"</loc></url>\n" for u in urls)+"</urlset>\n"
     (ROOT/"sitemap-cases.xml").write_text(xml,encoding="utf-8")
+    index_path=ROOT/"cases/index.html"
+    index_html=index_path.read_text(encoding="utf-8")
+    index_html=re.sub(r'<meta name="robots" content="[^"]+">', '<meta name="robots" content="'+("index,follow" if valid else "noindex,follow")+'">', index_html, count=1)
+    index_path.write_text(index_html,encoding="utf-8")
     print(f"Built {len(valid)} verified case pages; {len(urls)} indexable URLs.")
 if __name__=="__main__": main()
